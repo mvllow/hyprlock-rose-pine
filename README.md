@@ -15,6 +15,8 @@
 
 <img width="256" alt="Rosé Pine with App" src="rose-pine.png" />
 
+Rose-pine dawn and moon are being made, wait shortly
+
 ## Thanks to
 
 - [xuprcat](https://github.com/xuprcat)

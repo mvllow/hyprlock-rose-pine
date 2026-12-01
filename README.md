@@ -7,8 +7,8 @@
 
 ## Usage
 
-1. copy `hyprlock.conf` and your desired theme to .`config/hypr/`
-2. import your desired theme at the beginning of `hyprlock.conf`
+1. Copy `hyprlock.conf` and your desired theme to .`config/hypr/`
+2. Import your desired theme at the beginning of `hyprlock.conf`
 
 `source = $HOME/.config/hypr/rose-pine.conf`
 
@@ -23,10 +23,10 @@
 <img width="256" alt="Rosé Pine with hyprlock" src="rose-pine.png" />
 
 ### Rosé Pine Moon
-<img width="256" alt="Rosé Pine with hyprlock" src="rose-pine-dawn.png" />
+<img width="256" alt="Rosé Pine with hyprlock" src="rose-pine-moon.png" />
 
 ### Rosé Pine Dawn
-<img width="256" alt="Rosé Pine with hyprlock" src="rose-pine-moon.png" />
+<img width="256" alt="Rosé Pine with hyprlock" src="rose-pine-dawn.png" />
 
 ## Thanks to
 

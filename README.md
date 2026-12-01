@@ -31,3 +31,11 @@
 ## Thanks to
 
 - [xuprcat](https://github.com/xuprcat)
+
+<!-- BLOOM_BUILD_START -->
+This theme was built using [bloom](https://github.com/rose-pine/rose-pine-bloom):
+
+```sh
+bloom build template.conf --output dist --prefix % --format hex --plain
+```
+<!-- BLOOM_BUILD_END -->
